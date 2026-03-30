@@ -4,6 +4,8 @@ import NavbarDemo from '@/common/navbar'
 import React from 'react'
 import About from '@/components/home/about'
 import Collection from '@/components/home/collection'
+import Roadmap from '@/components/home/roadmap'
+import Footer from '@/common/footer'
 
 const Home = () => {
     // Background: #0A0A12
@@ -18,6 +20,8 @@ const Home = () => {
         <Banner />
         <About />
         <Collection />
+        <Roadmap />
+        <Footer />
     </div>
   )
 }

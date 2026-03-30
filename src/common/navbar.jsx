@@ -16,18 +16,18 @@ import Logo from "@/custom/logo";
 export default function NavbarDemo() {
   const navItems = [
     {
-      name: "About Us",
-      link: "#about-us",
+      name: "About",
+      link: "#about",
       offset: 100,
     },
     {
-      name: "Solutions",
-      link: "#solutions",
+      name: "Collection",
+      link: "#collection",
       offset: 100,
     },
     {
-      name: "Projects",
-      link: "#projects",
+      name: "Roadmap",
+      link: "#roadmap",
       offset: 100,
     },
   ];

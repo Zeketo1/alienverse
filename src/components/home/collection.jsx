@@ -31,7 +31,7 @@ const Collection = () => {
     const displayedItems = showAll ? collectionItems : collectionItems.slice(0, 8)
 
     return (
-        <section className='relative w-full bg-[#0A0A12] overflow-hidden py-20 md:py-28'>
+        <section id='collection' className='relative w-full bg-[#0A0A12] overflow-hidden py-20 md:py-28'>
             <div className='absolute inset-0 opacity-10 pointer-events-none'>
                 <div className='absolute top-0 left-0 w-full h-full'
                     style={{
@@ -165,4 +165,4 @@ const Collection = () => {
     )
 }
 
-export default Collection
+export default Collection

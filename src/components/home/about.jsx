@@ -2,7 +2,7 @@ import React from 'react'
 
 const About = () => {
     return (
-        <section className='relative w-full bg-[#0A0A12] overflow-hidden py-20 md:py-28'>
+        <section id='about' className='relative w-full bg-[#0A0A12] overflow-hidden py-20 md:py-28'>
             {/* Background decorative elements */}
             <div className='absolute inset-0 opacity-10'>
                 <div className='absolute top-0 left-0 w-full h-full'
@@ -60,7 +60,7 @@ const About = () => {
                         </p>
 
                         <p className='font-inter text-base md:text-lg text-gray-400 leading-relaxed'>
-                            These NFTs are more than visuals — they are identities, stories, and fragments of a larger cosmic narrative.
+                            These NFTs are more than visuals they are identities, stories, and fragments of a larger cosmic narrative.
                         </p>
 
                         {/* Stats row */}
