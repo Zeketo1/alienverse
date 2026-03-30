@@ -14,7 +14,7 @@ const Banner = () => {
                         <br className='hidden md:block' /> design. Each piece tells a story from beyond the stars.</p>
                     <div className='flex flex-col md:flex-row justify-between gap-4 mt-4 w-full md:w-fit px-5 md:px-0'>
                         <button className='w-full md:w-fit px-10 py-3 md:py-2 cursor-pointer bg-[#21E786] text-black text-sm font-bakbak'>CONNECT WALLET</button>
-                        <button className='flex items-center gap-2 w-full md:w-fit px-10 py-3 md:py-2 cursor-pointer border-[3px] border-[#21E786] text-white text-sm font-bakbak'>
+                        <button className='flex justify-center items-center gap-2 w-full md:w-fit px-10 py-3 md:py-2 cursor-pointer border-[3px] border-[#21E786] text-white text-sm font-bakbak'>
                             <FaDiscord size={22} /> DISCORD
                         </button>
                     </div>

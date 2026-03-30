@@ -2,6 +2,8 @@ import Banner from '@/components/home/banner'
 import Navbar from '@/components/navbar-menu-demo'
 import NavbarDemo from '@/common/navbar'
 import React from 'react'
+import About from '@/components/home/about'
+import Collection from '@/components/home/collection'
 
 const Home = () => {
     // Background: #0A0A12
@@ -14,7 +16,8 @@ const Home = () => {
     <div className=''>
         <NavbarDemo />
         <Banner />
-        <div className='h-screen w-full bg-red-500' />
+        <About />
+        <Collection />
     </div>
   )
 }

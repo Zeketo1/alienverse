@@ -1,0 +1,94 @@
+import React from 'react'
+
+const About = () => {
+    return (
+        <section className='relative w-full bg-[#0A0A12] overflow-hidden py-20 md:py-28'>
+            {/* Background decorative elements */}
+            <div className='absolute inset-0 opacity-10'>
+                <div className='absolute top-0 left-0 w-full h-full'
+                    style={{
+                        backgroundImage: 'linear-gradient(rgba(33,231,134,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(33,231,134,0.1) 1px, transparent 1px)',
+                        backgroundSize: '60px 60px'
+                    }}
+                />
+            </div>
+            {/* Glowing orb accent */}
+            <div className='absolute -top-32 -right-32 w-96 h-96 rounded-full bg-[#21E786]/10 blur-[120px]' />
+            <div className='absolute -bottom-32 -left-32 w-80 h-80 rounded-full bg-[#21E786]/5 blur-[100px]' />
+
+            <div className='relative z-10 max-w-7xl mx-auto px-5 md:px-10'>
+                {/* Section label */}
+                <div className='flex items-center gap-3 mb-10'>
+                    <div className='w-8 h-[2px] bg-[#21E786]' />
+                    <span className='font-bakbak text-[#21E786] text-sm tracking-[0.3em] uppercase'>About the project</span>
+                </div>
+
+                <div className='flex flex-col lg:flex-row items-center gap-12 lg:gap-16'>
+                    {/* Image side */}
+                    <div className='relative w-full lg:w-1/2 flex justify-center'>
+                        <div className='relative'>
+                            {/* Decorative border frame */}
+                            <div className='absolute -inset-3 border border-[#21E786]/20 rounded-sm' />
+                            <div className='absolute -inset-6 border border-[#21E786]/10 rounded-sm' />
+                            {/* Corner accents */}
+                            <div className='absolute -top-6 -left-6 w-4 h-4 border-t-2 border-l-2 border-[#21E786]' />
+                            <div className='absolute -top-6 -right-6 w-4 h-4 border-t-2 border-r-2 border-[#21E786]' />
+                            <div className='absolute -bottom-6 -left-6 w-4 h-4 border-b-2 border-l-2 border-[#21E786]' />
+                            <div className='absolute -bottom-6 -right-6 w-4 h-4 border-b-2 border-r-2 border-[#21E786]' />
+
+                            <img
+                                src="/images/collection/11.png"
+                                alt="Alien Entity"
+                                className='w-full max-w-md lg:max-w-lg object-cover rounded-sm'
+                            />
+                            {/* Image overlay gradient */}
+                            <div className='absolute inset-0 bg-linear-to-t from-[#0A0A12] via-transparent to-transparent opacity-40 rounded-sm' />
+                        </div>
+                    </div>
+
+                    {/* Content side */}
+                    <div className='w-full lg:w-1/2 flex flex-col gap-6'>
+                        <h2 className='font-orbitron text-3xl md:text-4xl font-bold text-white leading-tight'>
+                            Fragments of the <br />
+                            <span className='text-[#21E786]'>Unknown Universe</span>
+                        </h2>
+
+                        <div className='w-16 h-[2px] bg-[#21E786]' />
+
+                        <p className='font-inter text-base md:text-lg text-gray-300 leading-relaxed'>
+                            This project is a digital archive of alien entities, each uniquely designed to represent life forms from unknown galaxies.
+                        </p>
+
+                        <p className='font-inter text-base md:text-lg text-gray-400 leading-relaxed'>
+                            These NFTs are more than visuals — they are identities, stories, and fragments of a larger cosmic narrative.
+                        </p>
+
+                        {/* Stats row */}
+                        <div className='flex flex-wrap gap-8 mt-4 pt-6 border-t border-white/10'>
+                            <div className='flex flex-col'>
+                                <span className='font-orbitron text-2xl md:text-3xl font-bold text-[#21E786]'>10K+</span>
+                                <span className='font-inter text-sm text-gray-500 mt-1'>Unique Entities</span>
+                            </div>
+                            <div className='flex flex-col'>
+                                <span className='font-orbitron text-2xl md:text-3xl font-bold text-[#21E786]'>∞</span>
+                                <span className='font-inter text-sm text-gray-500 mt-1'>Galaxies Explored</span>
+                            </div>
+                            <div className='flex flex-col'>
+                                <span className='font-orbitron text-2xl md:text-3xl font-bold text-[#21E786]'>1</span>
+                                <span className='font-inter text-sm text-gray-500 mt-1'>Cosmic Narrative</span>
+                            </div>
+                        </div>
+
+                        <div className='mt-4'>
+                            <button className='px-10 py-3 md:py-2 cursor-pointer border-[3px] border-[#21E786] text-white text-sm font-bakbak hover:bg-[#21E786] hover:text-black transition-all duration-300'>
+                                EXPLORE COLLECTION
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    )
+}
+
+export default About
