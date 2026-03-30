@@ -1,8 +1,21 @@
+import Banner from '@/components/home/banner'
+import Navbar from '@/components/navbar-menu-demo'
+import NavbarDemo from '@/common/navbar'
 import React from 'react'
 
 const Home = () => {
+    // Background: #0A0A12
+    // Primary: #7F5AF0 (soft purple glow)
+    // Secondary: #2CB67D (alien green)
+    // Accent: #FFD166 (energy highlight)
+    // Text: #FFFFFE
+
   return (
-    <div>Home</div>
+    <div className=''>
+        <NavbarDemo />
+        <Banner />
+        <div className='h-screen w-full bg-red-500' />
+    </div>
   )
 }
 
