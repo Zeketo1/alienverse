@@ -2,9 +2,12 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './styles/index.css'
 import App from './App.jsx'
+import Web3Provider from './providers/Web3Provider.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <Web3Provider>
+      <App />
+    </Web3Provider>
   </StrictMode>,
 )
